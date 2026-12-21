@@ -1,0 +1,1 @@
+SELECT 'First Test Message' AS MESSAGE;
