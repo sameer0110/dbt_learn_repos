@@ -33,3 +33,4 @@ models:
   dbt_learn_repos:
     silver_airbnb:
       +schema: 'silver_airbnb'
+      +materialized: table

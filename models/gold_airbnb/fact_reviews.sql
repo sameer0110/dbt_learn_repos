@@ -1,0 +1,1 @@
+select * from DBT_DEV_DB.SILVER_AIRBNB.stg_reviews
